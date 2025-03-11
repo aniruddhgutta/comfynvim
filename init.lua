@@ -1,0 +1,13 @@
+-- My minimal neovim config
+require("options")
+require("keybinds")
+require("lazy-setup")
+
+-- Set colorscheme
+vim.cmd.colorscheme("tokyonight-night")
+-- vim.cmd.colorscheme("ayu-dark")
+-- vim.cmd.colorscheme("catppuccin-mocha")
+
+-- Transparency
+-- vim.cmd("highlight Normal guibg=none")
+-- vim.cmd("highlight NonText guibg=none")
