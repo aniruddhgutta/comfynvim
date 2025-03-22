@@ -21,7 +21,7 @@ o.tabstop = 2
 o.softtabstop = 2
 o.smartindent = true
 o.autoindent = true
--- o.expandtab = true
+o.expandtab = true
 
 -- Enable filetype-specific plugins and indentation
 -- o.filetype = "on"

@@ -1,4 +1,5 @@
 return {
+	-- Mason
 	{
 		"williamboman/mason.nvim",
 		lazy = false,
@@ -23,6 +24,8 @@ return {
 			},
 		},
 	},
+
+	-- Mason-lspconfig
 	{
 		"williamboman/mason-lspconfig.nvim",
 		lazy = false,
@@ -40,6 +43,8 @@ return {
 			})
 		end,
 	},
+
+	-- Lspconfig
 	{
 		"neovim/nvim-lspconfig",
 		lazy = false,
@@ -73,7 +78,4 @@ return {
 			end
 		end,
 	},
-	{
-		"github/copilot.vim",
-	}
 }

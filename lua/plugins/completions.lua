@@ -49,7 +49,7 @@ return {
 					["<C-f>"] = cmp.mapping.scroll_docs(4),
 					["<C-Space>"] = cmp.mapping.complete(),
 					["<C-e>"] = cmp.mapping.abort(),
-					["<CR>"] = cmp.mapping.confirm({ select = true }),
+					-- ["<CR>"] = cmp.mapping.confirm({ select = true }),
 					["<Tab>"] = cmp.mapping.confirm({ select = true }),
 				}),
 
@@ -58,9 +58,13 @@ return {
 					{ name = "nvim_lsp" },
 					{ name = "luasnip" },
 					{ name = "buffer" },
+					{ name = 'render-markdown' },
 				}),
 			})
 		end,
 	},
+
+	-- Copilot - provides GitHub Copilot integration
+	{ "github/copilot.vim" },
 }
 
