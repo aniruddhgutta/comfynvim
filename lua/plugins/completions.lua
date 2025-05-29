@@ -79,6 +79,9 @@ return {
   },
 
   -- Copilot - provides GitHub Copilot integration
-  { "github/copilot.vim" },
+  {
+    "github/copilot.vim",
+    enabled = false,
+  },
 }
 

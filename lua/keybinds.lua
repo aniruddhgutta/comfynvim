@@ -5,6 +5,7 @@ local map = vim.keymap.set
 -- General mappings
 map("i", "jk", "<ESC>")
 map("n", "<Esc>", "<cmd>noh<CR>", { desc = "general clear highlights" })
+map("i", "<C-BS>", "<C-W>", {noremap = true, desc = "deletes word highlighted before cursror"})
 
 -- Line numbers
 map("n", "<leader>n", "<cmd>set nu!<CR>", { desc = "toggle line number" })
