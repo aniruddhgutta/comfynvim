@@ -43,6 +43,17 @@ o.splitbelow = true
 o.splitright = true
 o.timeoutlen = 400
 
+-- Character limit column
+o.colorcolumn = "80"
+
+-- Disable colorcolumn for markdown
+vim.api.nvim_create_autocmd("FileType", {
+  pattern = "markdown",
+  callback = function()
+    vim.opt_local.colorcolumn = ""
+  end,
+})
+
 -- go to previous/next line with h,l,left arrow and right arrow
 o.whichwrap:append "<>[]hl"
 
