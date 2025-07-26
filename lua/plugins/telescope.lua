@@ -1,10 +1,12 @@
 return {
   {
     "nvim-telescope/telescope-ui-select.nvim",
+    enabled = false,
   },
   {
     "nvim-telescope/telescope.nvim",
     dependencies = { "nvim-lua/plenary.nvim" },
+    enabled = false,
     config = function()
       require("telescope").setup({
         extensions = {
